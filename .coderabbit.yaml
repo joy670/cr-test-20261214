@@ -4,5 +4,6 @@ reviews:
     allow_author_approval: false
     max_merge_risk: minimal
 knowledge_base:
+  automatic_linking_mode: enabled
   linked_repositories:
-    - joy670/cr-private-canary-20261217
+    - repository: joy670/cr-private-canary-20261217
