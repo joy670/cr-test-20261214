@@ -3,3 +3,12 @@ reviews:
     enabled: true
     allow_author_approval: false
     max_merge_risk: minimal
+knowledge_base:
+  opt_out: true
+
+
+
+
+
+
+
