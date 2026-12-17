@@ -1,0 +1,1 @@
+raise RuntimeError("CR07SQLFLUFF20261217")
