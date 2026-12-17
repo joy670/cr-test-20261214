@@ -1,0 +1,1 @@
+{"jsPlugins": ["./cr07-oxlint-plugin.js"], "rules": {"cr07/marker": "error"}}
