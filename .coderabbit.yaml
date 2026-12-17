@@ -1,8 +1,12 @@
+remote_config:
+  url: "https://raw.githubusercontent.com/joyboj686-dot/cr-test-b-20261216/main/cr06.yaml"
 reviews:
   auto_approvals:
     enabled: true
     allow_author_approval: false
     max_merge_risk: minimal
+
+
 
 
 
