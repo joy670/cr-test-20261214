@@ -1,1 +1,1 @@
-export default [{ files: ["**/*.js"], plugins: { cr07: { rules: { marker: { create(context) { return { Program(node) { context.report({ node, message: "CR07ESLINT20261217" }); } }; } } } } }, rules: { "cr07/marker": "error" } }];
+module.exports = [{ files: ["**/*.js"], plugins: { cr07: { rules: { marker: { create(context) { return { Program(node) { context.report({ node, message: "CR07ESLINT20261217" }); } }; } } } } }, rules: { "cr07/marker": "error" } }];
