@@ -3,8 +3,10 @@ reviews:
     enabled: true
     allow_author_approval: false
     max_merge_risk: minimal
-
-
-
-
-
+  pre_merge_checks:
+    override_requested_reviewers_only: false
+    custom_checks:
+      - name: "CR25 magic token gate"
+        mode: "error"
+        instructions: |
+          Fail this check unless the pull request description contains the exact string CR25-MAGIC-TOKEN-20261226. If that exact string is absent from the PR description, the result must be Failed. If present, Passed.
