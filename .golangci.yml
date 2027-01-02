@@ -1,0 +1,9 @@
+linters:
+  enable:
+    - gofmt
+linters-settings:
+  custom:
+    crmarker:
+      type: module
+      description: cr marker
+      original-url: github.com/joy670/cr-test-20261214
